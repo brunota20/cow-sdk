@@ -1,5 +1,20 @@
 # Changelog
 
+## [3.0.4](https://github.com/cowprotocol/cow-sdk/compare/sdk-flash-loans-v3.0.3...sdk-flash-loans-v3.0.4) (2026-05-18)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @cowprotocol/sdk-app-data bumped to 5.1.1
+    * @cowprotocol/sdk-trading bumped to 2.0.4
+    * @cowprotocol/sdk-order-signing bumped to 1.0.2
+  * devDependencies
+    * @cowprotocol/sdk-ethers-v5-adapter bumped to 0.4.5
+    * @cowprotocol/sdk-ethers-v6-adapter bumped to 0.4.5
+    * @cowprotocol/sdk-viem-adapter bumped to 0.3.19
+
 ## [3.0.3](https://github.com/cowprotocol/cow-sdk/compare/sdk-flash-loans-v3.0.2...sdk-flash-loans-v3.0.3) (2026-04-28)
 
 
